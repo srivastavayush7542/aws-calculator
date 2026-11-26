@@ -51,6 +51,15 @@ body {
   max-width: 390px;
 }
 
+.page-heading {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-align: center;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
 .calculator {
   background-color: var(--bg-card);
   border: 1px solid var(--border-card);
